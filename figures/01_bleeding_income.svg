@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-10-11T11:27:36.001803</dc:date>
+    <dc:date>2026-11-03T07:33:23.345006</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -38,44 +38,44 @@ z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_3">
-    <path d="M 108.340364 331.338082 
-L 158.190545 331.338082 
+    <path d="M 108.340364 331.947336 
+L 158.190545 331.947336 
 L 158.190545 179.5392 
 L 108.340364 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #dcdcdc"/>
+" clip-path="url(#p0b06136126)" style="fill: #dcdcdc"/>
    </g>
    <g id="patch_4">
-    <path d="M 197.358545 283.548918 
-L 247.208727 283.548918 
+    <path d="M 197.358545 282.80746 
+L 247.208727 282.80746 
 L 247.208727 179.5392 
 L 197.358545 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #dcdcdc"/>
+" clip-path="url(#p0b06136126)" style="fill: #dcdcdc"/>
    </g>
    <g id="patch_5">
-    <path d="M 286.376727 267.712267 
-L 336.226909 267.712267 
+    <path d="M 286.376727 267.086959 
+L 336.226909 267.086959 
 L 336.226909 179.5392 
 L 286.376727 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #dcdcdc"/>
+" clip-path="url(#p0b06136126)" style="fill: #dcdcdc"/>
    </g>
    <g id="patch_6">
-    <path d="M 375.394909 256.978571 
-L 425.245091 256.978571 
+    <path d="M 375.394909 256.421709 
+L 425.245091 256.421709 
 L 425.245091 179.5392 
 L 375.394909 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #dcdcdc"/>
+" clip-path="url(#p0b06136126)" style="fill: #dcdcdc"/>
    </g>
    <g id="patch_7">
-    <path d="M 464.413091 230.251815 
-L 514.263273 230.251815 
+    <path d="M 464.413091 232.0685 
+L 514.263273 232.0685 
 L 514.263273 179.5392 
 L 464.413091 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #dcdcdc"/>
+" clip-path="url(#p0b06136126)" style="fill: #dcdcdc"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
@@ -138,71 +138,71 @@ z
     </g>
    </g>
    <g id="patch_8">
-    <path d="M 108.340364 230.722218 
-L 158.190545 230.722218 
+    <path d="M 108.340364 232.727996 
+L 158.190545 232.727996 
 L 158.190545 179.5392 
 L 108.340364 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #a50f15"/>
+" clip-path="url(#p0b06136126)" style="fill: #a50f15"/>
    </g>
    <g id="patch_9">
-    <path d="M 197.358545 263.353796 
-L 247.208727 263.353796 
+    <path d="M 197.358545 263.116319 
+L 247.208727 263.116319 
 L 247.208727 179.5392 
 L 197.358545 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #a50f15"/>
+" clip-path="url(#p0b06136126)" style="fill: #a50f15"/>
    </g>
    <g id="patch_10">
-    <path d="M 286.376727 259.307843 
-L 336.226909 259.307843 
+    <path d="M 286.376727 258.892955 
+L 336.226909 258.892955 
 L 336.226909 179.5392 
 L 286.376727 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #a50f15"/>
+" clip-path="url(#p0b06136126)" style="fill: #a50f15"/>
    </g>
    <g id="patch_11">
-    <path d="M 375.394909 251.119415 
-L 425.245091 251.119415 
+    <path d="M 375.394909 250.710351 
+L 425.245091 250.710351 
 L 425.245091 179.5392 
 L 375.394909 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #a50f15"/>
+" clip-path="url(#p0b06136126)" style="fill: #a50f15"/>
    </g>
    <g id="patch_12">
-    <path d="M 464.413091 227.189735 
-L 514.263273 227.189735 
+    <path d="M 464.413091 228.955079 
+L 514.263273 228.955079 
 L 514.263273 179.5392 
 L 464.413091 179.5392 
 z
-" clip-path="url(#p2cde438416)" style="fill: #a50f15"/>
+" clip-path="url(#p0b06136126)" style="fill: #a50f15"/>
    </g>
    <g id="line2d_10">
     <path d="M 57.6 179.5392 
 L 547.2 179.5392 
-" clip-path="url(#p2cde438416)" style="fill: none; stroke: #1f1f1f; stroke-width: 1.4; stroke-linecap: square"/>
+" clip-path="url(#p0b06136126)" style="fill: none; stroke: #1f1f1f; stroke-width: 1.4; stroke-linecap: square"/>
    </g>
    <g id="text_10">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="160.861091" y="334.430123" transform="rotate(-0 160.861091 334.430123)">3.3%</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="160.861091" y="335.039377" transform="rotate(-0 160.861091 335.039377)">3.3%</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="249.879273" y="286.640959" transform="rotate(-0 249.879273 286.640959)">2.2%</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="249.879273" y="285.899501" transform="rotate(-0 249.879273 285.899501)">2.2%</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="338.897455" y="270.804308" transform="rotate(-0 338.897455 270.804308)">1.9%</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="338.897455" y="270.179" transform="rotate(-0 338.897455 270.179)">1.9%</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="427.915636" y="260.070612" transform="rotate(-0 427.915636 260.070612)">1.7%</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="427.915636" y="259.51375" transform="rotate(-0 427.915636 259.51375)">1.6%</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="516.933818" y="233.343856" transform="rotate(-0 516.933818 233.343856)">1.1%</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="516.933818" y="235.160541" transform="rotate(-0 516.933818 235.160541)">1.1%</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="160.861091" y="347.493803" transform="rotate(-0 160.861091 347.493803)">before support</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; text-anchor: start; fill: #9a9a9a" x="160.861091" y="348.103057" transform="rotate(-0 160.861091 348.103057)">before support</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #a50f15" transform="translate(175.315631 219.396205)">after</text>
-    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #a50f15" transform="translate(162.66524 229.680873)">support</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #a50f15" transform="translate(175.315631 219.277467)">after</text>
+    <text style="font-size: 8.5px; font-family: 'Inter'; fill: #a50f15" transform="translate(162.66524 229.562135)">support</text>
    </g>
    <g id="text_17">
     <text style="font-size: 8px; font-family: 'Inter'; text-anchor: start; fill: #555555" x="60.270545" y="172.010792" transform="rotate(-0 60.270545 172.010792)">gained</text>
@@ -211,19 +211,19 @@ L 547.2 179.5392
     <text style="font-size: 8px; font-family: 'Inter'; text-anchor: start; fill: #a50f15" x="60.270545" y="192.88792" transform="rotate(-0 60.270545 192.88792)">lost</text>
    </g>
    <g id="text_19">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="133.265455" y="209.132174" transform="rotate(-0 133.265455 209.132174)">1.1%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="133.265455" y="210.135063" transform="rotate(-0 133.265455 210.135063)">1.1%</text>
    </g>
    <g id="text_20">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="222.283636" y="225.447963" transform="rotate(-0 222.283636 225.447963)">1.8%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="222.283636" y="225.329225" transform="rotate(-0 222.283636 225.329225)">1.8%</text>
    </g>
    <g id="text_21">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="311.301818" y="223.424986" transform="rotate(-0 311.301818 223.424986)">1.7%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="311.301818" y="223.217543" transform="rotate(-0 311.301818 223.217543)">1.7%</text>
    </g>
    <g id="text_22">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="400.32" y="219.330773" transform="rotate(-0 400.32 219.330773)">1.5%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="400.32" y="219.126241" transform="rotate(-0 400.32 219.126241)">1.5%</text>
    </g>
    <g id="text_23">
-    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="489.338182" y="207.365932" transform="rotate(-0 489.338182 207.365932)">1.0%</text>
+    <text style="font-weight: 700; font-size: 11px; font-family: 'Inter'; text-anchor: middle; fill: #ffffff" x="489.338182" y="208.248604" transform="rotate(-0 489.338182 208.248604)">1.1%</text>
    </g>
   </g>
   <g id="text_24">
@@ -232,7 +232,7 @@ L 547.2 179.5392
   </g>
   <g id="text_25">
    <text style="font-size: 9.5px; font-family: 'Inter'; fill: #555555" transform="translate(11.52 74.588076)">Excess spending on food, home energy and motor fuel during the Russia–Ukraine price shock,</text>
-   <text style="font-size: 9.5px; font-family: 'Inter'; fill: #555555" transform="translate(11.52 90.680557)">March 2022 to August 2026, as a share of each income fifth's disposable income.</text>
+   <text style="font-size: 9.5px; font-family: 'Inter'; fill: #555555" transform="translate(11.52 90.736221)">March 2022 to September 2026, as a share of each income fifth's disposable income.</text>
   </g>
   <g id="text_26">
    <text style="font-size: 7.5px; font-family: 'Inter'; fill: #9a9a9a" transform="translate(11.52 396.016143)">Support (€380 for all, €1,300 energietoeslag in 2022 and 2023) assumes 55% take-up in the poorest fifth.</text>
@@ -241,7 +241,7 @@ L 547.2 179.5392
   </g>
  </g>
  <defs>
-  <clipPath id="p2cde438416">
+  <clipPath id="p0b06136126">
    <rect x="57.6" y="146.88" width="489.6" height="233.28"/>
   </clipPath>
  </defs>

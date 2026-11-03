@@ -1,43 +1,43 @@
 {
-  "latest_price_month": "2026-08",
+  "latest_price_month": "2026-09",
   "ukraine": {
-    "months": 54,
+    "months": 55,
     "first_month": "2022-03",
-    "last_month": "2026-08",
+    "last_month": "2026-09",
     "gross_pct_income": {
-      "Q1": 3.25,
-      "Q2": 2.23,
-      "Q3": 1.89,
-      "Q4": 1.66,
-      "Q5": 1.09
+      "Q1": 3.27,
+      "Q2": 2.21,
+      "Q3": 1.88,
+      "Q4": 1.65,
+      "Q5": 1.13
     },
     "net_pct_income": {
-      "Q1": 1.1,
-      "Q2": 1.8,
-      "Q3": 1.71,
+      "Q1": 1.14,
+      "Q2": 1.79,
+      "Q3": 1.7,
       "Q4": 1.53,
-      "Q5": 1.02
+      "Q5": 1.06
     },
     "core_pct_income": {
-      "Q1": 5.94,
-      "Q2": 3.98,
-      "Q3": 3.12,
-      "Q4": 2.78,
-      "Q5": 2.02
+      "Q1": 5.98,
+      "Q2": 3.97,
+      "Q3": 3.11,
+      "Q4": 2.77,
+      "Q5": 2.1
     },
     "gross_eur": {
-      "Q1": 2731.0,
-      "Q2": 3296.0,
-      "Q3": 3987.0,
-      "Q4": 5022.0,
-      "Q5": 6293.0
+      "Q1": 2780.0,
+      "Q2": 3356.0,
+      "Q3": 4060.0,
+      "Q4": 5115.0,
+      "Q5": 6411.0
     },
     "net_eur": {
-      "Q1": 921.0,
-      "Q2": 2656.0,
-      "Q3": 3607.0,
-      "Q4": 4642.0,
-      "Q5": 5913.0
+      "Q1": 970.0,
+      "Q2": 2716.0,
+      "Q3": 3680.0,
+      "Q4": 4735.0,
+      "Q5": 6031.0
     },
     "compensation_eur": {
       "Q1": 1810.0,
@@ -46,41 +46,41 @@
       "Q4": 380.0,
       "Q5": 380.0
     },
-    "national_gross_eur_bn": 35.2317947856356,
-    "national_compensation_eur_bn": 5.929962,
+    "national_gross_eur_bn": 36.143384679370804,
+    "national_compensation_eur_bn": 5.973042,
     "grocery_months": {
-      "Q1": 3.5,
-      "Q2": 7.91,
-      "Q3": 8.44,
-      "Q4": 8.49,
-      "Q5": 8.31
+      "Q1": 3.68,
+      "Q2": 8.08,
+      "Q3": 8.6,
+      "Q4": 8.65,
+      "Q5": 8.47
     },
     "lifetimes": {
-      "low_gross": 156.38323880859673,
-      "low_net": 122.51045379947593,
-      "central_gross": 390.95809702149177,
-      "central_net": 306.27613449868977,
-      "high_gross": 781.9161940429835,
-      "high_net": 612.5522689973795
+      "low_gross": 168.06873962468626,
+      "low_net": 132.35896750791844,
+      "central_gross": 420.1718490617156,
+      "central_net": 330.8974187697961,
+      "high_gross": 840.3436981234312,
+      "high_net": 661.7948375395922
     },
-    "life_years_central_net": 25114.643028892562,
-    "healthy_life_years_central_net": 53183.9499435372,
-    "days_per_person_central_net": 0.5239066453693174,
-    "households_total": 8259000.0,
+    "life_years_central_net": 27133.58833912328,
+    "healthy_life_years_central_net": 57459.36354167283,
+    "days_per_person_central_net": 0.5619406780151357,
+    "households_total": 8319000.0,
     "gross_pct_spending": {
-      "Q1": 2.6,
+      "Q1": 2.59,
       "Q2": 2.6,
       "Q3": 2.72,
       "Q4": 2.69,
-      "Q5": 2.48
+      "Q5": 2.47
     },
     "channel_eur_mean_household": {
-      "core": 7513.0,
-      "food": 3194.0,
-      "home_energy": 1423.0,
-      "motor_fuel": -351.0
+      "core": 7678.0,
+      "food": 3263.0,
+      "home_energy": 1440.0,
+      "motor_fuel": -358.0
     },
-    "q1_break_even_take_up": 0.9041315816422252,
+    "q1_break_even_take_up": 0.9231891843784715,
     "support_years": {
       "first_month": "2022-03",
       "last_month": "2023-12",
@@ -112,49 +112,49 @@
         "Q4": 1827.0,
         "Q5": 2346.0
       },
-      "q1_break_even_take_up": 0.3189816671658095
+      "q1_break_even_take_up": 0.31898166716580956
     },
     "peak_energy_gap_pct": 96.0688604460848,
     "peak_energy_gap_month": "2022-10"
   },
   "iran": {
-    "months": 6,
+    "months": 7,
     "first_month": "2026-03",
-    "last_month": "2026-08",
+    "last_month": "2026-09",
     "gross_pct_income": {
       "Q1": 0.24,
       "Q2": 0.27,
       "Q3": 0.32,
-      "Q4": 0.28,
-      "Q5": 0.19
+      "Q4": 0.29,
+      "Q5": 0.21
     },
     "net_pct_income": {
-      "Q1": 0.14,
-      "Q2": 0.13,
-      "Q3": 0.16,
-      "Q4": 0.13,
-      "Q5": 0.11
+      "Q1": 0.16,
+      "Q2": 0.15,
+      "Q3": 0.19,
+      "Q4": 0.16,
+      "Q5": 0.13
     },
     "core_pct_income": {
-      "Q1": 1.73,
-      "Q2": 1.15,
-      "Q3": 0.9,
-      "Q4": 0.8,
-      "Q5": 0.58
+      "Q1": 1.78,
+      "Q2": 1.16,
+      "Q3": 0.91,
+      "Q4": 0.81,
+      "Q5": 0.63
     },
     "gross_eur": {
-      "Q1": 24.0,
-      "Q2": 48.0,
-      "Q3": 81.0,
-      "Q4": 104.0,
-      "Q5": 135.0
+      "Q1": 28.0,
+      "Q2": 57.0,
+      "Q3": 97.0,
+      "Q4": 124.0,
+      "Q5": 160.0
     },
     "net_eur": {
-      "Q1": 14.0,
-      "Q2": 23.0,
-      "Q3": 41.0,
-      "Q4": 49.0,
-      "Q5": 75.0
+      "Q1": 18.0,
+      "Q2": 32.0,
+      "Q3": 57.0,
+      "Q4": 69.0,
+      "Q5": 100.0
     },
     "compensation_eur": {
       "Q1": 10.0,
@@ -163,78 +163,78 @@
       "Q4": 55.0,
       "Q5": 60.0
     },
-    "national_gross_eur_bn": 0.6471188121107855,
-    "national_compensation_eur_bn": 0.313842,
+    "national_gross_eur_bn": 0.7734286946039787,
+    "national_compensation_eur_bn": 0.316122,
     "grocery_months": {
-      "Q1": 0.05,
-      "Q2": 0.06,
-      "Q3": 0.09,
-      "Q4": 0.08,
-      "Q5": 0.1
+      "Q1": 0.06,
+      "Q2": 0.09,
+      "Q3": 0.12,
+      "Q4": 0.12,
+      "Q5": 0.13
     },
     "lifetimes": {
-      "low_gross": 2.474172811405291,
-      "low_net": 1.265816843954465,
-      "central_gross": 6.185432028513228,
-      "central_net": 3.164542109886163,
-      "high_gross": 12.370864057026456,
-      "high_net": 6.329084219772326
+      "low_gross": 3.1016166405606715,
+      "low_net": 1.8264891527835663,
+      "central_gross": 7.754041601401678,
+      "central_net": 4.5662228819589155,
+      "high_gross": 15.508083202803356,
+      "high_net": 9.132445763917831
     },
-    "life_years_central_net": 259.4924530106654,
-    "healthy_life_years_central_net": 549.5134299049383,
-    "days_per_person_central_net": 0.005413169536157556,
-    "households_total": 8259000.0,
+    "life_years_central_net": 374.4302763206311,
+    "healthy_life_years_central_net": 792.9111733848658,
+    "days_per_person_central_net": 0.007754507097081159,
+    "households_total": 8319000.0,
     "gross_pct_spending": {
       "Q1": 0.19,
       "Q2": 0.32,
-      "Q3": 0.47,
-      "Q4": 0.47,
+      "Q3": 0.48,
+      "Q4": 0.48,
       "Q5": 0.45
     },
     "channel_eur_mean_household": {
-      "core": 261.0,
-      "food": -11.0,
-      "home_energy": -0.0,
-      "motor_fuel": 89.0
+      "core": 312.0,
+      "food": -24.0,
+      "home_energy": 5.0,
+      "motor_fuel": 112.0
     },
     "q1_break_even_take_up": null,
     "support_years": null,
-    "peak_energy_gap_pct": 2.623119509103211,
-    "peak_energy_gap_month": "2026-08"
+    "peak_energy_gap_pct": 3.289426773038029,
+    "peak_energy_gap_month": "2026-09"
   },
-  "standardised_income_ratio_q5_q1": 4.760932944606414,
+  "standardised_income_ratio_q5_q1": 4.4576271186440675,
   "energy_bounds": {
     "ukraine": {
       "energy_weight_0": {
         "gross_pct_income": {
           "Q1": 1.59,
-          "Q2": 1.14,
-          "Q3": 1.0,
-          "Q4": 0.9,
-          "Q5": 0.63
+          "Q2": 1.12,
+          "Q3": 0.99,
+          "Q4": 0.89,
+          "Q5": 0.65
         },
         "net_pct_income": {
-          "Q1": -0.56,
-          "Q2": 0.71,
-          "Q3": 0.82,
-          "Q4": 0.78,
-          "Q5": 0.57
+          "Q1": -0.54,
+          "Q2": 0.7,
+          "Q3": 0.81,
+          "Q4": 0.77,
+          "Q5": 0.58
         }
       },
       "energy_weight_1": {
         "gross_pct_income": {
-          "Q1": 4.91,
-          "Q2": 3.32,
-          "Q3": 2.78,
-          "Q4": 2.41,
-          "Q5": 1.54
+          "Q1": 4.95,
+          "Q2": 3.3,
+          "Q3": 2.76,
+          "Q4": 2.4,
+          "Q5": 1.6
         },
         "net_pct_income": {
-          "Q1": 2.76,
-          "Q2": 2.89,
-          "Q3": 2.6,
-          "Q4": 2.29,
-          "Q5": 1.48
+          "Q1": 2.82,
+          "Q2": 2.88,
+          "Q3": 2.59,
+          "Q4": 2.28,
+          "Q5": 1.53
         }
       }
     },
@@ -244,15 +244,15 @@
           "Q1": 0.24,
           "Q2": 0.27,
           "Q3": 0.32,
-          "Q4": 0.28,
-          "Q5": 0.19
+          "Q4": 0.29,
+          "Q5": 0.21
         },
         "net_pct_income": {
-          "Q1": 0.14,
-          "Q2": 0.13,
-          "Q3": 0.16,
-          "Q4": 0.13,
-          "Q5": 0.11
+          "Q1": 0.16,
+          "Q2": 0.15,
+          "Q3": 0.19,
+          "Q4": 0.16,
+          "Q5": 0.13
         }
       },
       "energy_weight_1": {
@@ -260,15 +260,15 @@
           "Q1": 0.24,
           "Q2": 0.27,
           "Q3": 0.32,
-          "Q4": 0.28,
-          "Q5": 0.19
+          "Q4": 0.29,
+          "Q5": 0.21
         },
         "net_pct_income": {
-          "Q1": 0.14,
-          "Q2": 0.13,
-          "Q3": 0.16,
-          "Q4": 0.13,
-          "Q5": 0.11
+          "Q1": 0.16,
+          "Q2": 0.15,
+          "Q3": 0.19,
+          "Q4": 0.16,
+          "Q5": 0.13
         }
       }
     }
